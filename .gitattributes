@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.md text
+*.svg text
+*.sh text eol=lf
