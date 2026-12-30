@@ -271,3 +271,21 @@ Tous les documents sont dans /docs/ :
 
 ![Armée de Terre](https://img.shields.io/badge/Arm%C3%A9e_de_Terre-Soutien_Officiel-blue?logo=france&logoColor=white)
 ![Légion Étrangère](https://img.shields.io/badge/L%C3%A9gion_%C3%89trang%C3%A8re-Honneur_et_Fid%C3%A9lit%C3%A9-success?logo=france&logoColor=white)
+
+
+---
+
+## 🎖️ Écosystème Défense
+
+Ce dépôt fait partie de l’écosystème défense de **teremuhamblin**, articulé autour de [WebERA](https://github.com/teremuhamblin/WebERA) — voir aussi [docs/ECOSYSTEME-DEFENSE.md](https://github.com/teremuhamblin/WebERA/blob/main/docs/ECOSYSTEME-DEFENSE.md).
+
+- 🛡️ [WebERA](https://github.com/teremuhamblin/WebERA) — cyberdéfense moderne : prévenir, détecter, répondre
+- 🎯 [LTactic](https://github.com/teremuhamblin/LTactic)
+- 🧠 [MantraLab](https://github.com/teremuhamblin/MantraLab)
+- 🐆 [ServalFR](https://github.com/teremuhamblin/ServalFR)
+- 🔵 [BLUETeam](https://github.com/teremuhamblin/BLUETeam)
+- 🚀 [VLX-16S](https://github.com/teremuhamblin/VLX-16S)
+- 🛰️ [TRPP13](https://github.com/teremuhamblin/TRPP13)
+- 🏛️ [LegionUHD](https://github.com/teremuhamblin/LegionUHD)
+- ⚙️ [VxWorks](https://github.com/teremuhamblin/VxWorks)
+- 🔐 [zero-trust](https://github.com/teremuhamblin/zero-trust)
