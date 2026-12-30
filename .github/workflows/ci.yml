@@ -1,0 +1,10 @@
+name: CI
+on: [push, pull_request]
+permissions: {contents: read}
+jobs:
+  ci:
+    name: Vérification des fichiers
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: for f in README.md LICENSE index.html docs/CHANGELOG.md; do test -f "$f" || exit 1; done; echo OK
